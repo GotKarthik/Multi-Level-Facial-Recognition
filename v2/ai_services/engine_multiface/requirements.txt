@@ -1,0 +1,5 @@
+Flask==3.1.2
+keras_facenet==0.3.2
+mtcnn==1.0.0
+numpy==2.4.2
+pymongo==4.16.0

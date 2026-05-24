@@ -1,0 +1,15 @@
+Flask
+Pillow
+facenet_pytorch
+flask_cors
+gdown
+keras_facenet
+matplotlib
+mtcnn
+numpy
+pymongo
+scikit_learn
+tensorflow
+torch
+torchvision
+ultralytics
