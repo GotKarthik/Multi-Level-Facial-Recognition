@@ -1,35 +1,35 @@
-# # Logs
-# logs
-# *.log
-# npm-debug.log*
-# yarn-debug.log*
-# yarn-error.log*
-# pnpm-debug.log*
-# lerna-debug.log*
-
-# node_modules
-# dist
-# dist-ssr
-# *.local
-
-# # Editor directories and files
-# .vscode/*
-# !.vscode/extensions.json
-# .idea
-# .DS_Store
-# *.suo
-# *.ntvs*
-# *.njsproj
-# *.sln
-# *.sw?
-
+# Node
 node_modules/
-.env
-.DS_Store
 dist/
-*.log
+.vite/
+
+# Python
 __pycache__/
-dataset/
-model.h5
-*.pkl
-output.jpg
+*.pyc
+venv/
+.venv/
+
+# Environment Variables
+.env
+
+# Models & Heavy Files (Managed by setup_models.py)
+ai_services/shared_models/*.h5
+ai_services/shared_models/*.pt
+ai_services/shared_models/*.pth
+
+# User Uploads & Data
+database_api/dataset/
+ai_services/engine_single_keras/static/uploads/
+ai_services/engine_single_torch/static/uploads/
+ai_services/engine_crowd/uploads/
+ai_services/engine_multiface/uploaded_image.jpg
+ai_services/engine_multiface/static/output.jpg
+database_api/multiface1.pkl
+
+# macOS
+.DS_Store
+
+# Generated outputs and temp files
+tempCodeRunnerFile.py
+ai_services/engine_single_keras/static/output_comparison.png
+ai_services/engine_multiface/attendance.csv
